@@ -1,2 +1,2 @@
 # UNIGIS-training
-A repository for all tasks regarding my UNIGIS modules.
+Für Gewinner und Hunde
